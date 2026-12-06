@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Tắt bình luận có liên quan nhất trên FB"
+  },
+  "appDesc": {
+    "message": "Tự động chuyển sắp xếp bình luận Facebook sang 'Tất cả bình luận'."
+  },
+  "ui_detected_lang": {
+    "message": "Ngôn ngữ được phát hiện"
+  },
+  "ui_status_waiting": {
+    "message": "ĐANG CHỜ..."
+  },
+  "ui_debounce": {
+    "message": "Độ trễ phát hiện (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Độ trễ khi nhấp (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Ủng hộ nhà phát triển"
+  }
+}

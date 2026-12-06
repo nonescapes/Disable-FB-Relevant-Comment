@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Изключи най-подходящите коментари във FB"
+  },
+  "appDesc": {
+    "message": "Автоматично превключва сортирането на коментарите във Facebook към 'Всички коментари'."
+  },
+  "ui_detected_lang": {
+    "message": "Засечен език"
+  },
+  "ui_status_waiting": {
+    "message": "ИЗЧАКВАНЕ..."
+  },
+  "ui_debounce": {
+    "message": "Закъснение при засичане (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Закъснение при клик (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Подкрепете разработчика"
+  }
+}

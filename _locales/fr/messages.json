@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Désactiver les commentaires plus pertinents de FB"
+  },
+  "appDesc": {
+    "message": "Passe automatiquement le tri des commentaires Facebook sur « Tous les commentaires »."
+  },
+  "ui_detected_lang": {
+    "message": "Langue détectée"
+  },
+  "ui_status_waiting": {
+    "message": "EN ATTENTE..."
+  },
+  "ui_debounce": {
+    "message": "Délai de détection (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Délai de clic (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Soutenir le développeur"
+  }
+}

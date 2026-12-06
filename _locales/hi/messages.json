@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "FB सबसे प्रासंगिक टिप्पणियाँ अक्षम करें"
+  },
+  "appDesc": {
+    "message": "Facebook टिप्पणी क्रम को स्वचालित रूप से 'सभी टिप्पणियाँ' पर स्विच करता है।"
+  },
+  "ui_detected_lang": {
+    "message": "पहचानी गई भाषा"
+  },
+  "ui_status_waiting": {
+    "message": "प्रतीक्षा कर रहा है..."
+  },
+  "ui_debounce": {
+    "message": "पहचान देरी (ms)"
+  },
+  "ui_click_delay": {
+    "message": "क्लिक देरी (ms)"
+  },
+  "ui_support_dev": {
+    "message": "डेवलपर का समर्थन करें"
+  }
+}

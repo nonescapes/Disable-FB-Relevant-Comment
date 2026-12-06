@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Zakázat nejrelevantnější komentáře na FB"
+  },
+  "appDesc": {
+    "message": "Automaticky přepne řazení komentářů na Facebooku na 'Všechny komentáře'."
+  },
+  "ui_detected_lang": {
+    "message": "Detekovaný jazyk"
+  },
+  "ui_status_waiting": {
+    "message": "ČEKÁ SE..."
+  },
+  "ui_debounce": {
+    "message": "Zpoždění detekce (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Zpoždění kliknutí (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Podpořte vývojáře"
+  }
+}

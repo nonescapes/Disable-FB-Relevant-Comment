@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "FBの「関連度の高い順」コメントを無効化"
+  },
+  "appDesc": {
+    "message": "Facebookのコメント表示を自動で「すべてのコメント」に切り替えます。"
+  },
+  "ui_detected_lang": {
+    "message": "検出された言語"
+  },
+  "ui_status_waiting": {
+    "message": "待機中…"
+  },
+  "ui_debounce": {
+    "message": "検出遅延（ミリ秒）"
+  },
+  "ui_click_delay": {
+    "message": "クリック遅延（ミリ秒）"
+  },
+  "ui_support_dev": {
+    "message": "開発を支援"
+  }
+}

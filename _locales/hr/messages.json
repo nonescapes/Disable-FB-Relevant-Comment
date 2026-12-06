@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Onemogući najrelevantnije FB komentare"
+  },
+  "appDesc": {
+    "message": "Automatski mijenja sortiranje komentara na Facebooku u 'Svi komentari'."
+  },
+  "ui_detected_lang": {
+    "message": "Otkriveni jezik"
+  },
+  "ui_status_waiting": {
+    "message": "ČEKA SE..."
+  },
+  "ui_debounce": {
+    "message": "Odgoda otkrivanja (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Odgoda klika (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Podržite razvojnog inženjera"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "FB সবচেয়ে প্রাসঙ্গিক মন্তব্য অক্ষম করুন"
+  },
+  "appDesc": {
+    "message": "স্বয়ংক্রিয়ভাবে Facebook মন্তব্য ক্রমকে 'সমস্ত মন্তব্য' এ পরিবর্তন করে।"
+  },
+  "ui_detected_lang": {
+    "message": "সনাক্ত করা ভাষা"
+  },
+  "ui_status_waiting": {
+    "message": "অপেক্ষা করছে..."
+  },
+  "ui_debounce": {
+    "message": "সনাক্তকরণ বিলম্ব (ms)"
+  },
+  "ui_click_delay": {
+    "message": "ক্লিক বিলম্ব (ms)"
+  },
+  "ui_support_dev": {
+    "message": "ডেভেলপারকে সমর্থন করুন"
+  }
+}

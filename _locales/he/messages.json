@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "השבת תגובות הכי רלוונטיות ב-FB"
+  },
+  "appDesc": {
+    "message": "משנה אוטומטית את סדר התגובות בפייסבוק ל'כל התגובות'."
+  },
+  "ui_detected_lang": {
+    "message": "שפה שהתגלתה"
+  },
+  "ui_status_waiting": {
+    "message": "ממתין..."
+  },
+  "ui_debounce": {
+    "message": "השהיית זיהוי (ms)"
+  },
+  "ui_click_delay": {
+    "message": "השהיית לחיצה (ms)"
+  },
+  "ui_support_dev": {
+    "message": "תמוך במתכנת"
+  }
+}

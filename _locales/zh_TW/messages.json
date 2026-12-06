@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "禁用 FB 最相關留言"
+  },
+  "appDesc": {
+    "message": "自動將 Facebook 留言排序切換為「所有留言」。"
+  },
+  "ui_detected_lang": {
+    "message": "目前偵測語言"
+  },
+  "ui_status_waiting": {
+    "message": "等待中..."
+  },
+  "ui_debounce": {
+    "message": "偵測延遲 (ms)"
+  },
+  "ui_click_delay": {
+    "message": "點擊延遲 (ms)"
+  },
+  "ui_support_dev": {
+    "message": "贊助開發"
+  }
+}

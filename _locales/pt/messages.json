@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Desativar comentários mais relevantes do FB"
+  },
+  "appDesc": {
+    "message": "Muda automaticamente a ordenação dos comentários do Facebook para 'Todos os comentários'."
+  },
+  "ui_detected_lang": {
+    "message": "Idioma detectado"
+  },
+  "ui_status_waiting": {
+    "message": "AGUARDANDO..."
+  },
+  "ui_debounce": {
+    "message": "Atraso na detecção (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Atraso ao clicar (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Apoiar o desenvolvedor"
+  }
+}

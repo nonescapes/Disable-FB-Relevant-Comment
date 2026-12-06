@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Poista FB:n olennaisimmat kommentit käytöstä"
+  },
+  "appDesc": {
+    "message": "Vaihtaa Facebook-kommenttien järjestyksen automaattisesti 'Kaikki kommentit' -tilaan."
+  },
+  "ui_detected_lang": {
+    "message": "Havaittu kieli"
+  },
+  "ui_status_waiting": {
+    "message": "ODOTTAA..."
+  },
+  "ui_debounce": {
+    "message": "Tunnistusviive (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Napsautusviive (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Tue kehittäjää"
+  }
+}

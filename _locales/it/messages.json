@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Disattiva commenti più rilevanti di FB"
+  },
+  "appDesc": {
+    "message": "Cambia automaticamente l’ordinamento dei commenti di Facebook in 'Tutti i commenti'."
+  },
+  "ui_detected_lang": {
+    "message": "Lingua rilevata"
+  },
+  "ui_status_waiting": {
+    "message": "IN ATTESA..."
+  },
+  "ui_debounce": {
+    "message": "Ritardo rilevamento (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Ritardo clic (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Supporta lo sviluppatore"
+  }
+}

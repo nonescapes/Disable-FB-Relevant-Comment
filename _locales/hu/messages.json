@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "FB legrelevánsabb hozzászólások letiltása"
+  },
+  "appDesc": {
+    "message": "Automatikusan átváltja a Facebook hozzászólás-sorrendet 'Összes hozzászólás' módra."
+  },
+  "ui_detected_lang": {
+    "message": "Észlelt nyelv"
+  },
+  "ui_status_waiting": {
+    "message": "VÁRAKOZÁS..."
+  },
+  "ui_debounce": {
+    "message": "Észlelési késleltetés (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Kattintási késleltetés (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Támogasd a fejlesztőt"
+  }
+}

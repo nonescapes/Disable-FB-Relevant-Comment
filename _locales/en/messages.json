@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Disable FB Relevant Comment"
+  },
+  "appDesc": {
+    "message": "Automatically switches Facebook comment sorting to 'All comments'."
+  },
+  "ui_detected_lang": {
+    "message": "Detected Language"
+  },
+  "ui_status_waiting": {
+    "message": "WAITING..."
+  },
+  "ui_debounce": {
+    "message": "Debounce (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Click Delay (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Support Dev"
+  }
+}

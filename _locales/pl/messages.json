@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Wyłącz najbardziej istotne komentarze na FB"
+  },
+  "appDesc": {
+    "message": "Automatycznie zmienia sortowanie komentarzy na Facebooku na „Wszystkie komentarze”."
+  },
+  "ui_detected_lang": {
+    "message": "Wykryty język"
+  },
+  "ui_status_waiting": {
+    "message": "OCZEKIWANIE..."
+  },
+  "ui_debounce": {
+    "message": "Opóźnienie wykrywania (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Opóźnienie kliknięcia (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Wesprzyj twórcę"
+  }
+}

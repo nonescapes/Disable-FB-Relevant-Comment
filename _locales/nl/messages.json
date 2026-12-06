@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Meest relevante FB-reacties uitschakelen"
+  },
+  "appDesc": {
+    "message": "Wijzigt automatisch de Facebook-reactiesortering naar 'Alle reacties'."
+  },
+  "ui_detected_lang": {
+    "message": "Gedetecteerde taal"
+  },
+  "ui_status_waiting": {
+    "message": "WACHTEN..."
+  },
+  "ui_debounce": {
+    "message": "Detectievertraging (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Klikvertraging (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Ondersteun de ontwikkelaar"
+  }
+}

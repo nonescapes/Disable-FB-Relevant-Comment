@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "I-disable ang pinaka may kaugnayan na komento sa FB"
+  },
+  "appDesc": {
+    "message": "Awtomatikong binabago ang pag-sort ng komento sa Facebook sa 'Lahat ng komento'."
+  },
+  "ui_detected_lang": {
+    "message": "Nakitaang Wika"
+  },
+  "ui_status_waiting": {
+    "message": "NAGHIHINTAY..."
+  },
+  "ui_debounce": {
+    "message": "Delay sa Pag-detect (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Delay sa Pag-click (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Suportahan ang Developer"
+  }
+}

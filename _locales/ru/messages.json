@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Отключить самые актуальные комментарии в FB"
+  },
+  "appDesc": {
+    "message": "Автоматически переключает сортировку комментариев в Facebook на «Все комментарии»."
+  },
+  "ui_detected_lang": {
+    "message": "Обнаруженный язык"
+  },
+  "ui_status_waiting": {
+    "message": "ОЖИДАНИЕ..."
+  },
+  "ui_debounce": {
+    "message": "Задержка определения (мс)"
+  },
+  "ui_click_delay": {
+    "message": "Задержка клика (мс)"
+  },
+  "ui_support_dev": {
+    "message": "Поддержать разработчика"
+  }
+}

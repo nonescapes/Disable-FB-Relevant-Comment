@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "FB 관련성 높은 댓글 비활성화"
+  },
+  "appDesc": {
+    "message": "Facebook 댓글 정렬을 자동으로 '모든 댓글'로 변경합니다."
+  },
+  "ui_detected_lang": {
+    "message": "감지된 언어"
+  },
+  "ui_status_waiting": {
+    "message": "대기 중..."
+  },
+  "ui_debounce": {
+    "message": "감지 지연 시간(ms)"
+  },
+  "ui_click_delay": {
+    "message": "클릭 지연 시간(ms)"
+  },
+  "ui_support_dev": {
+    "message": "개발자 후원"
+  }
+}

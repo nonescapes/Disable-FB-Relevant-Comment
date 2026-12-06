@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "FB En ilgili yorumları devre dışı bırak"
+  },
+  "appDesc": {
+    "message": "Facebook yorum sıralamasını otomatik olarak 'Tüm yorumlar' olarak değiştirir."
+  },
+  "ui_detected_lang": {
+    "message": "Algılanan dil"
+  },
+  "ui_status_waiting": {
+    "message": "BEKLENİYOR..."
+  },
+  "ui_debounce": {
+    "message": "Algılama gecikmesi (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Tıklama gecikmesi (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Geliştiriciyi destekle"
+  }
+}

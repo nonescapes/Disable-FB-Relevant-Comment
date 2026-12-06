@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "FB-relevanteste Kommentare deaktivieren"
+  },
+  "appDesc": {
+    "message": "Stellt die Facebook-Kommentarsortierung automatisch auf „Alle Kommentare“ um."
+  },
+  "ui_detected_lang": {
+    "message": "Erkannte Sprache"
+  },
+  "ui_status_waiting": {
+    "message": "WARTEN..."
+  },
+  "ui_debounce": {
+    "message": "Erkennungsverzögerung (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Klickverzögerung (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Entwickler unterstützen"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Zakázať najrelevantnejšie komentáre na FB"
+  },
+  "appDesc": {
+    "message": "Automaticky prepnúť triedenie komentárov na Facebooku na 'Všetky komentáre'."
+  },
+  "ui_detected_lang": {
+    "message": "Zistený jazyk"
+  },
+  "ui_status_waiting": {
+    "message": "ČAKÁ SA..."
+  },
+  "ui_debounce": {
+    "message": "Oneskorenie detekcie (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Oneskorenie kliknutia (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Podporte vývojára"
+  }
+}

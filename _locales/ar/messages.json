@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "تعطيل التعليقات الأكثر صلة على فيسبوك"
+  },
+  "appDesc": {
+    "message": "يغيّر ترتيب تعليقات فيسبوك تلقائيًا إلى «جميع التعليقات»."
+  },
+  "ui_detected_lang": {
+    "message": "اللغة المكتشفة"
+  },
+  "ui_status_waiting": {
+    "message": "في الانتظار..."
+  },
+  "ui_debounce": {
+    "message": "تأخير الكشف (مللي ثانية)"
+  },
+  "ui_click_delay": {
+    "message": "تأخير النقر (مللي ثانية)"
+  },
+  "ui_support_dev": {
+    "message": "ادعم المطور"
+  }
+}

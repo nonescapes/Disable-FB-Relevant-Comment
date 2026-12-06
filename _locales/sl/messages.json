@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Onemogoči najustreznejše FB komentarje"
+  },
+  "appDesc": {
+    "message": "Samodejno spremeni razvrščanje Facebook komentarjev na »Vsi komentarji«."
+  },
+  "ui_detected_lang": {
+    "message": "Zaznan jezik"
+  },
+  "ui_status_waiting": {
+    "message": "ČAKANJE..."
+  },
+  "ui_debounce": {
+    "message": "Zakasnitev zaznavanja (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Zakasnitev klika (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Podpri razvijalca"
+  }
+}

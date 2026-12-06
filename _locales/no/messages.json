@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Deaktiver mest relevante FB-kommentarer"
+  },
+  "appDesc": {
+    "message": "Bytter automatisk Facebook-kommentarsortering til 'Alle kommentarer'."
+  },
+  "ui_detected_lang": {
+    "message": "Oppdaget språk"
+  },
+  "ui_status_waiting": {
+    "message": "VENTER..."
+  },
+  "ui_debounce": {
+    "message": "Oppdagelsesforsinkelse (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Klikkforsinkelse (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Støtt utvikleren"
+  }
+}

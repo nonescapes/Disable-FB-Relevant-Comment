@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Dezactivează cele mai relevante comentarii de pe FB"
+  },
+  "appDesc": {
+    "message": "Schimbă automat sortarea comentariilor de pe Facebook la 'Toate comentariile'."
+  },
+  "ui_detected_lang": {
+    "message": "Limbă detectată"
+  },
+  "ui_status_waiting": {
+    "message": "ÎN AȘTEPTARE..."
+  },
+  "ui_debounce": {
+    "message": "Întârziere detectare (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Întârziere clic (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Sprijină dezvoltatorul"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Nonaktifkan komentar paling relevan FB"
+  },
+  "appDesc": {
+    "message": "Secara otomatis mengubah pengurutan komentar Facebook ke 'Semua komentar'."
+  },
+  "ui_detected_lang": {
+    "message": "Bahasa yang terdeteksi"
+  },
+  "ui_status_waiting": {
+    "message": "MENUNGGU..."
+  },
+  "ui_debounce": {
+    "message": "Jeda deteksi (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Jeda klik (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Dukung Pengembang"
+  }
+}

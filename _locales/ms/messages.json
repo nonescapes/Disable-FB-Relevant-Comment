@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Nyahaktifkan komen paling berkaitan FB"
+  },
+  "appDesc": {
+    "message": "Secara automatik menukar susunan komen Facebook kepada 'Semua komen'."
+  },
+  "ui_detected_lang": {
+    "message": "Bahasa dikesan"
+  },
+  "ui_status_waiting": {
+    "message": "SEDANG MENUNGGU..."
+  },
+  "ui_debounce": {
+    "message": "Lengah pengesanan (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Lengah klik (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Sokong Pemaju"
+  }
+}

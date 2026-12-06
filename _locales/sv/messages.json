@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Inaktivera mest relevanta FB-kommentarer"
+  },
+  "appDesc": {
+    "message": "Byter automatiskt Facebook-kommentarsortering till 'Alla kommentarer'."
+  },
+  "ui_detected_lang": {
+    "message": "Detekterat språk"
+  },
+  "ui_status_waiting": {
+    "message": "VÄNTAR..."
+  },
+  "ui_debounce": {
+    "message": "Detekteringsfördröjning (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Klickfördröjning (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Stöd utvecklaren"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Вимкнути найактуальніші коментарі FB"
+  },
+  "appDesc": {
+    "message": "Автоматично перемикає сортування коментарів у Facebook на «Усі коментарі»."
+  },
+  "ui_detected_lang": {
+    "message": "Виявлена мова"
+  },
+  "ui_status_waiting": {
+    "message": "ОЧІКУВАННЯ..."
+  },
+  "ui_debounce": {
+    "message": "Затримка виявлення (мс)"
+  },
+  "ui_click_delay": {
+    "message": "Затримка кліку (мс)"
+  },
+  "ui_support_dev": {
+    "message": "Підтримати розробника"
+  }
+}

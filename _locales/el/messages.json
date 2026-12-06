@@ -1,0 +1,23 @@
+{
+  "appName": {
+    "message": "Απενεργοποίηση των πιο σχετικών σχολίων του FB"
+  },
+  "appDesc": {
+    "message": "Αλλάζει αυτόματα την ταξινόμηση των σχολίων στο Facebook σε 'Όλα τα σχόλια'."
+  },
+  "ui_detected_lang": {
+    "message": "Εντοπισμένη γλώσσα"
+  },
+  "ui_status_waiting": {
+    "message": "ΑΝΑΜΟΝΗ..."
+  },
+  "ui_debounce": {
+    "message": "Καθυστέρηση ανίχνευσης (ms)"
+  },
+  "ui_click_delay": {
+    "message": "Καθυστέρηση κλικ (ms)"
+  },
+  "ui_support_dev": {
+    "message": "Υποστήριξη προγραμματιστή"
+  }
+}
