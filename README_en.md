@@ -26,9 +26,9 @@ Install the extension for free from your browser's official store:
 
 | Browser | Installation Link |
 | :--- | :--- |
-| **Google Chrome** | [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](YOUR_CHROME_STORE_LINK) |
-| **Microsoft Edge** | [![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft-Edge_Addons-blue?style=for-the-badge&logo=microsoft-edge&logoColor=white)](YOUR_EDGE_ADDONS_LINK) |
-| **Mozilla Firefox** | [![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-orange?style=for-the-badge&logo=firefox-browser&logoColor=white)](YOUR_FIREFOX_ADDONS_LINK) |
+| **Google Chrome** | [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chrome.google.com/webstore/detail/oklecmdigmmkohanajenlphfakgjjelc) |
+| **Microsoft Edge** | ![Coming Soon](https://img.shields.io/badge/Microsoft_Edge-Coming_Soon-lightgrey?style=for-the-badge&logo=microsoft-edge&logoColor=white) |
+| **Mozilla Firefox** | ![Coming Soon](https://img.shields.io/badge/Firefox-Coming_Soon-lightgrey?style=for-the-badge&logo=firefox-browser&logoColor=white) |
 
 ## Privacy
 This extension does not collect, store, or transmit any personal data. All functionality is strictly limited to active Facebook tabs.
