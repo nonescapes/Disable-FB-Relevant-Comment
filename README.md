@@ -26,9 +26,9 @@ Facebook 預設會將貼文留言設為「最相關」，經常隱藏大量真�
 
 | 瀏覽器 (Browser) | 安裝連結 (Installation Link) |
 | :--- | :--- |
-| **Google Chrome** | [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](填入你的Chrome商店連結) |
-| **Microsoft Edge** | [![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft-Edge_Addons-blue?style=for-the-badge&logo=microsoft-edge&logoColor=white)](填入你的Edge商店連結) |
-| **Mozilla Firefox** | [![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-orange?style=for-the-badge&logo=firefox-browser&logoColor=white)](填入你的Firefox商店連結) |
+| **Google Chrome** | [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chrome.google.com/webstore/detail/oklecmdigmmkohanajenlphfakgjjelc) |
+| **Microsoft Edge** | ![Coming Soon](https://img.shields.io/badge/Microsoft_Edge-敬請期待-lightgrey?style=for-the-badge&logo=microsoft-edge&logoColor=white) |
+| **Mozilla Firefox** | ![Coming Soon](https://img.shields.io/badge/Firefox-敬請期待-lightgrey?style=for-the-badge&logo=firefox-browser&logoColor=white) |
 
 ## 隱私權 (Privacy)
 本擴充功能不收集、儲存或傳輸任何個人資料。所有功能僅限於在 Facebook 網站的當前分頁上運作。
